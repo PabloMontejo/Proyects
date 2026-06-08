@@ -1,0 +1,5 @@
+# Dependencias del backend.
+# Fase 0: solo lo necesario para levantar la API.
+# En la Fase 1 añadiremos: pvlib, pandas, numpy, sqlmodel.
+fastapi==0.111.0
+uvicorn[standard]==0.30.1

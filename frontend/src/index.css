@@ -1,0 +1,4 @@
+/* Estas 3 lineas cargan todo Tailwind. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+frontend/node_modules/
+
+# Build del frontend
+frontend/dist/
+
+# Entornos virtuales y cache de Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno (nunca subir claves)
+.env
+backend/.env
+frontend/.env
+
+# Base de datos local SQLite (se crea sola)
+*.db
+backend/*.db
+
+# Sistema
+.DS_Store

@@ -1,0 +1,16 @@
+# Configuracion de despliegue del BACKEND en Render (plan gratis).
+# Render lee este archivo automaticamente cuando conectas el repo.
+services:
+  - type: web
+    name: solar-design-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      # Estas claves las pegaras tu mismo en el panel de Render (no se suben al repo).
+      - key: NREL_API_KEY
+        sync: false
+      - key: NREL_EMAIL
+        sync: false
