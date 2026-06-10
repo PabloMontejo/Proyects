@@ -1,5 +1,9 @@
 # Dependencias del backend.
-# Fase 0: solo lo necesario para levantar la API.
-# En la Fase 1 añadiremos: pvlib, pandas, numpy, sqlmodel.
+# pvlib = motor de calculo solar (estandar de la industria, Sandia/NREL).
+# scipy es necesario para el modelo electrico de los paneles (single-diode).
 fastapi==0.111.0
 uvicorn[standard]==0.30.1
+pvlib==0.11.2
+pandas==2.2.3
+numpy==2.1.3
+scipy==1.14.1
